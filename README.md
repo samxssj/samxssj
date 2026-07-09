@@ -19,6 +19,10 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=samxssj&style=flat-square&color=7c3aed&label=PROFILE+VIEWS)
 ![Followers](https://img.shields.io/github/followers/samxssj?style=flat-square&color=6D28D9&labelColor=0D0221&label=FOLLOWERS)
 
+<br/>
+
+[![ES](https://img.shields.io/badge/🇪🇸-Español-7C3AED?style=for-the-badge&labelColor=1a1a2e)](README.md) [![EN](https://img.shields.io/badge/🇬🇧-English-333?style=for-the-badge&labelColor=1a1a2e)](README.en.md)
+
 </div>
 
 ---
