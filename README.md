@@ -75,7 +75,7 @@ Me interesa el desarrollo full-stack con TypeScript/Next.js en el frontend y Nod
 
 <br/>
 
-Ecosistema digital para una academia de Brazilian Jiu-Jitsu real (El Masnou, Barcelona): sitio público, alta de alumnos con firma digital, y panel de administración privado (alumnos, cuotas, seguros, facturación en PDF, planes).
+Ecosistema digital para una academia de Brazilian Jiu-Jitsu real (El Masnou, Barcelona, ~300 alumnos): sitio público, alta de alumnos con firma digital, y panel de administración privado (alumnos, cuotas, seguros, facturación en PDF, planes).
 
 | | |
 |---|---|
@@ -157,6 +157,7 @@ Gestión de brackets/llaves de torneo en vivo, con sincronización cliente-servi
 - Implementación de contenedores y despliegues con Docker
 - Mantenimiento y optimización de bases de datos PostgreSQL
 - Automatización de procesos internos y documentación técnica
+- Optimización de flujos repetitivos del taller: reducción del 50% del tiempo por actividad
 
 `Java` `React` `SQL` `Docker` `PostgreSQL`
 
