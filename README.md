@@ -12,6 +12,7 @@
 <br/>
 
 <a href="mailto:samuelbermudez2812@gmail.com"><img src="https://img.shields.io/badge/Email-4C1D95?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e" /></a>
+<a href="https://www.linkedin.com/in/samuel-bermudez-rodriguez/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=inspire&logoColor=white&labelColor=1a1a2e" /></a>
 <a href="https://github.com/samxssj" target="_blank"><img src="https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e" /></a>
 
 <br/><br/>
@@ -212,6 +213,7 @@ Gestión de brackets/llaves de torneo en vivo, con sincronización cliente-servi
 <div align="center">
 
 <a href="mailto:samuelbermudez2812@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/samuel-bermudez-rodriguez/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=inspire&logoColor=white" /></a>
 <a href="https://github.com/samxssj"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
